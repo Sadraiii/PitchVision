@@ -1,0 +1,16 @@
+# PitchVision – versionslåste dependencies (testet med Python 3.11–3.13, CPU).
+# PyTorch: denne pin installerer standard-wheel fra PyPI. På Windows/macOS er det
+# CPU-udgaven; for NVIDIA-GPU se README (installér torch fra pytorch.org først).
+ultralytics==8.4.234
+torch==2.15.0
+torchvision==0.29.2
+opencv-python==5.1.0.95
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+streamlit==1.68.0
+lap==0.5.14
+pillow==13.0.0
+
+# Udvikling / test
+pytest==9.2.0

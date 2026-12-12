@@ -1,0 +1,17 @@
+# Streamlit-konfiguration for PitchVision.
+
+[server]
+# Maks. uploadstørrelse i MB (skal matche FMA_MAX_UPLOAD_MB / Settings.max_upload_mb).
+maxUploadSize = 4096
+# Lokal app: ingen filovervågning nødvendig i drift.
+runOnSave = false
+
+[browser]
+# Send ikke brugsstatistik til Streamlit (data skal blive lokalt).
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+primaryColor = "#1b7f3b"
